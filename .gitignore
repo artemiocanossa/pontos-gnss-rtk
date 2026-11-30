@@ -1,0 +1,11 @@
+# Lista de liberação: ignora tudo por padrão
+/*
+
+# Libera só o que é do projeto
+!.gitignore
+!README.md
+!requirements.txt
+!analise_hrms.ipynb
+
+# Quando o notebook gerar os próprios gráficos, libere a pasta tirando o # abaixo
+# !figuras/
