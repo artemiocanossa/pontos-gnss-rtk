@@ -4,7 +4,7 @@
 
 Análise de dados com Python sobre a precisão horizontal (HRMS) de pontos GNSS RTK coletados em levantamentos topográficos reais no noroeste paulista (2024–2026).
 
-O projeto segue o ciclo do curso **Análise de dados com Python: dos dados brutos às conclusões** (IBM / Coursera): obter → limpar → explorar → modelar → refinar.
+O projeto segue o ciclo do curso: obter → limpar → explorar → modelar → refinar.
 
 ## Pergunta
 
