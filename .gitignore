@@ -7,5 +7,10 @@
 !requirements.txt
 !analise_hrms.ipynb
 
+# Da pasta de dados, só a versão anonimizada
+!/dados/
+/dados/*
+!/dados/dados_gnss_anonimizado.csv
+
 # Quando o notebook gerar os próprios gráficos, libere a pasta tirando o # abaixo
 # !figuras/
